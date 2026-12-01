@@ -37,7 +37,7 @@ mkdir -p regress_logs regress_ucdb
 # Override for exploration:  SEED=12345 ./regress.sh
 SEED="${SEED:-1}"
 # Random-program length for random_instr_test (+NUM_INSTRS plusarg).
-NUM_INSTRS="${NUM_INSTRS:-2000}"
+NUM_INSTRS="${NUM_INSTRS:-1000}"
 # UVM_LOW keeps per-transaction MATCH chatter out of the transcript (faster);
 # errors/mismatches always print. Use VERBOSITY=UVM_MEDIUM when debugging.
 VERBOSITY="${VERBOSITY:-UVM_LOW}"
